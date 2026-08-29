@@ -4,7 +4,8 @@ import { GitBranch, Link, User } from "lucide-react";
 const socials = [
   { icon: GitBranch, label: "GitHub", handle: "@Honeyb007", href: "https://github.com/Honeyb007" },
   { icon: Link, label: "X (Twitter)", handle: "@Khee", href: "https://x.com/KudiratObo30415" },
-  { icon: User, label: "LinkedIn", handle: "Kudirat Ovayami", href: "#" },
+  { icon: User, label: "LinkedIn", handle: "Kudirat Ovayami", href: "https://www.linkedin.com/in/dev-khee" },
+  { icon: Link, label: "WhatsApp", handle: "__khee", href: "https://wa.me/2348141736141" },
 ];
 
 export default function Contact() {
